@@ -26,4 +26,4 @@ for question in payload.get("items", []):
   score = question.get("score", 0)
   title = question.get("title", "Untitled")
   link = question.get("link", "")
-  print(f"[{score}] {title} boiii {link}")
+  print(f"[{score}] {title} boiii {link}") #btw boiii means "->" i just wanted to add that
